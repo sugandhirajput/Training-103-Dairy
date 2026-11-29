@@ -1,1 +1,296 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI and ML Training Diary</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:16px;line-height:1.6;color:#1d2433;background:#fff}header{text-align:center}a{color:#1750b5}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}.g a{border:1px solid #ccd;border-radius:8px;padding:10px;text-decoration:none}</style><body><header><h1>AI and Machine Learning Training Diary</h1><p>TR-103 | Sugandhi Rajput | URN 2302690<br>Hashbyte DevTech Solutions Pvt. Ltd. | June–July 2026</p></header><div class="g"><a href="day1.html"><b>Day 1</b><br>Introduction to AI and Machine Learning</a><a href="day2.html"><b>Day 2</b><br>Python Basics (draft)</a><a href="day3.html"><b>Day 3</b><br>Control Flow and Functions (draft)</a><a href="day4.html"><b>Day 4</b><br>Python Data Structures (draft)</a><a href="day5.html"><b>Day 5</b><br>NumPy (draft)</a><a href="day6.html"><b>Day 6</b><br>Pandas Basics (draft)</a><a href="day7.html"><b>Day 7</b><br>Data Cleaning (draft)</a><a href="day8.html"><b>Day 8</b><br>Data Visualization (draft)</a><a href="day9.html"><b>Day 9</b><br>Exploratory Data Analysis (draft)</a><a href="day10.html"><b>Day 10</b><br>Statistics for ML (draft)</a><a href="day11.html"><b>Day 11</b><br>Probability Basics (draft)</a><a href="day12.html"><b>Day 12</b><br>Data Preprocessing (draft)</a><a href="day13.html"><b>Day 13</b><br>Linear Regression (draft)</a><a href="day14.html"><b>Day 14</b><br>Regression Evaluation (draft)</a><a href="day15.html"><b>Day 15</b><br>Logistic Regression (draft)</a><a href="day16.html"><b>Day 16</b><br>Classification Metrics (draft)</a><a href="day17.html"><b>Day 17</b><br>K-Nearest Neighbors (draft)</a><a href="day18.html"><b>Day 18</b><br>Decision Trees (draft)</a><a href="day19.html"><b>Day 19</b><br>Random Forest (draft)</a><a href="day20.html"><b>Day 20</b><br>Support Vector Machine (draft)</a><a href="day21.html"><b>Day 21</b><br>Naive Bayes (draft)</a><a href="day22.html"><b>Day 22</b><br>Model Validation (draft)</a><a href="day23.html"><b>Day 23</b><br>Hyperparameter Tuning (draft)</a><a href="day24.html"><b>Day 24</b><br>K-Means Clustering (draft)</a><a href="day25.html"><b>Day 25</b><br>Principal Component Analysis (draft)</a><a href="day26.html"><b>Day 26</b><br>Neural Networks (draft)</a><a href="day27.html"><b>Day 27</b><br>Deep Learning with Keras (draft)</a><a href="day28.html"><b>Day 28</b><br>Computer Vision Basics (draft)</a><a href="day29.html"><b>Day 29</b><br>NLP Basics (draft)</a><a href="day30.html"><b>Day 30</b><br>Mini Project and Revision (draft)</a></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI/ML Training Diary | Sugandhi Rajput</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1020;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111426;
+    border-bottom: 1px solid #292d45;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #e94b83;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ed5792;
+}
+
+.hero {
+    margin: 35px 7%;
+    padding: 55px 35px;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #4c176b, #17234c);
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #d7d8e5;
+    margin-bottom: 18px;
+}
+
+.tag {
+    color: #ffb7d2;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    background: #e94b83;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.section {
+    padding: 25px 7%;
+}
+
+.section h2 {
+    margin-bottom: 8px;
+    font-size: 25px;
+}
+
+.subtitle {
+    color: #aeb3c8;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 15px;
+}
+
+.info-card {
+    background: #191d32;
+    border: 1px solid #303650;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.info-card h3 {
+    color: #ff76a7;
+    margin-bottom: 8px;
+}
+
+.day-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 14px;
+}
+
+.day-card {
+    background: #191d32;
+    border: 1px solid #303650;
+    border-radius: 10px;
+    padding: 16px;
+    text-decoration: none;
+    color: white;
+    transition: 0.2s;
+}
+
+.day-card:hover {
+    border-color: #ed5792;
+    transform: translateY(-3px);
+    background: #222743;
+}
+
+.day-card b {
+    color: #ff76a7;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.day-card span {
+    font-size: 13px;
+    color: #c2c7d8;
+}
+
+footer {
+    text-align: center;
+    padding: 28px 10px;
+    margin-top: 35px;
+    color: #aeb3c8;
+    background: #111426;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav a {
+        margin: 5px;
+    }
+    .hero h1 {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AI/ML TRAINING</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#diary">Daily Diary</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="tag">TRAINING REPORT | TR-103</div>
+    <h1>Artificial Intelligence<br>& Machine Learning</h1>
+    <p>
+        My 30-Day Training Journey at
+        Hashbyte DevTech Solutions Pvt. Ltd.
+    </p>
+    <p>
+        <b>Sugandhi Rajput</b> |
+        URN: 2302690
+    </p>
+    <p>June – July 2026</p>
+    <a href="#diary" class="button">Explore Daily Diary →</a>
+</section>
+
+<section class="section" id="about">
+    <h2>About My Training</h2>
+    <p class="subtitle">
+        A record of my learning, practical work and technical development.
+    </p>
+
+    <div class="info-grid">
+        <div class="info-card">
+            <h3>👩‍🎓 Student</h3>
+            <p>Sugandhi Rajput</p>
+            <p>URN: 2302690</p>
+        </div>
+
+        <div class="info-card">
+            <h3>🏢 Organization</h3>
+            <p>Hashbyte DevTech Solutions Pvt. Ltd.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>💻 Training Domain</h3>
+            <p>Artificial Intelligence & Machine Learning</p>
+        </div>
+
+        <div class="info-card">
+            <h3>📅 Duration</h3>
+            <p>June – July 2026</p>
+            <p>30-Day Training Diary</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="diary">
+    <h2>📚 Daily Training Diary</h2>
+    <p class="subtitle">
+        Select a day to view its detailed training report.
+    </p>
+
+    <div class="day-grid" id="dayGrid"></div>
+</section>
+
+<footer>
+    <p>AI/ML Training Report – TR-103</p>
+    <p>Prepared by Sugandhi Rajput | URN: 2302690</p>
+    <p>Hashbyte DevTech Solutions Pvt. Ltd.</p>
+</footer>
+
+<script>
+const topics = [
+"Introduction to AI and Machine Learning",
+"Python Basics",
+"Control Flow and Functions",
+"Python Data Structures",
+"NumPy",
+"Pandas Basics",
+"Data Cleaning",
+"Data Visualization",
+"Exploratory Data Analysis",
+"Statistics for ML",
+"Probability Basics",
+"Data Preprocessing",
+"Linear Regression",
+"Regression Evaluation",
+"Logistic Regression",
+"Classification Metrics",
+"K-Nearest Neighbors",
+"Decision Trees",
+"Random Forest",
+"Support Vector Machine",
+"Naive Bayes",
+"Model Validation",
+"Hyperparameter Tuning",
+"K-Means Clustering",
+"Principal Component Analysis",
+"Neural Networks",
+"Deep Learning with Keras",
+"Computer Vision Basics",
+"NLP Basics",
+"Mini Project and Revision"
+];
+
+const grid = document.getElementById("dayGrid");
+
+topics.forEach((topic, index) => {
+    const day = index + 1;
+    const card = document.createElement("a");
+
+    card.href = `day${day}.html`;
+    card.className = "day-card";
+
+    card.innerHTML = `
+        <b>DAY ${day}</b>
+        <span>${topic}</span>
+    `;
+
+    grid.appendChild(card);
+});
+</script>
+
+</body>
+</html>
